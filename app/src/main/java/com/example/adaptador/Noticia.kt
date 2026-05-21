@@ -1,3 +1,5 @@
 package com.example.adaptador
 
-data class Noticia(var title: String, var description: String)
+data class Noticia(var title: String, var description: String) {
+    val titulo: String
+}
